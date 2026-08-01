@@ -1,0 +1,116 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "componentelogin/1.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0-windows7.0/componentelogin.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/componentelogin.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "componentelogin/1.0.0": {
+      "sha512": "JEDQstiL0r0hoIKBPkHHXN2uniHI2Dn+UigQ39XrZScfH7zC2TXMbC2I8vPGcgk7Bm03bYxozO3f8pTVBIW5FA==",
+      "type": "package",
+      "path": "componentelogin/1.0.0",
+      "files": [
+        ".nupkg.metadata",
+        "componentelogin.1.0.0.nupkg.sha512",
+        "componentelogin.nuspec",
+        "lib/net8.0-windows7.0/componentelogin.dll"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "componentelogin >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\iedep\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\iedep\\Documents\\mayo-agosto2026\\programacion orientada a eventos\\NuevaVentana\\NuevaVentana.csproj",
+      "projectName": "NuevaVentana",
+      "projectPath": "C:\\Users\\iedep\\Documents\\mayo-agosto2026\\programacion orientada a eventos\\NuevaVentana\\NuevaVentana.csproj",
+      "packagesPath": "C:\\Users\\iedep\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\iedep\\Documents\\mayo-agosto2026\\programacion orientada a eventos\\NuevaVentana\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\iedep\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Users\\iedep\\Documents\\NetCore\\PaqueteriaNuguet": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.200"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "dependencies": {
+          "componentelogin": {
+            "target": "Package",
+            "version": "[1.0.0, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
